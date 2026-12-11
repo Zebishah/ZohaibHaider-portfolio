@@ -145,14 +145,14 @@ export function Hero() {
             </h1>
             <div className="hero-title-stroke" aria-hidden="true" />
             <div className="hero-intro-story">
-              <p className="hero-focus">Scalable Software. AI Products. Intelligent Automation.</p>
+              <p className="hero-focus">Scalable Software. Agentic AI. Intelligent Automation.</p>
               <p className="hero-intro-description">
                 I’m a Full-Stack &amp; AI Software Engineer with 2+ years of professional experience
-                delivering 12+ production applications. I build secure web platforms, AI-powered
-                products, agentic workflows, and business automation. My work connects React and
-                Next.js, Node.js and Python services, LLM integrations, RAG, LangGraph, MCP, n8n,
-                and reliable data systems. From architecture and testing to cloud deployment, I
-                build software that is useful, maintainable, and dependable.
+                delivering 12+ production applications. I engineer secure, scalable platforms,
+                AI-powered products, and intelligent automation using React, Next.js, Node.js,
+                NestJS, Python, and FastAPI. My expertise spans AI agents, LLM integration, RAG,
+                LangGraph, MCP, n8n, and model fine-tuning. From architecture and testing to
+                deployment, I deliver reliable, maintainable software.
               </p>
               <div className="hero-intro-actions">
                 <a className="hero-work-button" href="#work">
