@@ -121,7 +121,7 @@ export function ProjectCaseStudy({ project }: { project: Project }) {
                 </div>
                 <div>
                   <dt>Complete inventory</dt>
-                  <dd>{project.stack.length} tools &amp; techniques</dd>
+                  <dd>Tools &amp; techniques</dd>
                 </div>
               </dl>
               <a href="#study-build">
@@ -382,7 +382,7 @@ export function ProjectCaseStudy({ project }: { project: Project }) {
               index="05"
               eyebrow="THE COMPLETE TECHNOLOGY INVENTORY"
               title="Every layer of the stack."
-              description={`${project.stack.length} unique tools and techniques across ${project.stackGroups.length} engineering layers. Includes frameworks, services, integrations, development tools, and explicitly labelled alternative paths.`}
+              description="Explore the tools and techniques across the engineering layers, including frameworks, services, integrations, development tools, and explicitly labelled alternative paths."
             />
             <div className="study-full-stack">
               <ProjectTechStack project={project} full />

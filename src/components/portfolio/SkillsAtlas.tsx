@@ -23,7 +23,7 @@ import {
   ArrowRight,
   ArrowRight as Go,
 } from "lucide-react";
-import { skillDomains, domainTools, skillCoverage, toolNotes, type SkillName } from "./skillWorld";
+import { skillDomains, domainTools, toolNotes, type SkillName } from "./skillWorld";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowUpRight,
@@ -123,7 +123,7 @@ import {
   SiCheerio,
 } from "react-icons/si";
 import type { IconType } from "react-icons";
-import { skillGroups, totalSkills } from "@/lib/skills";
+import { skillGroups } from "@/lib/skills";
 import { projects } from "@/lib/projects";
 import { usePortfolioMotion } from "./Motion";
 import "./SkillsAtlas.css";
@@ -359,7 +359,6 @@ function ToolIcon({ name, size = 22 }: { name: string; size?: number }) {
 export function SkillsAtlas() {
   const [domain, setDomain] = useState(3);
   const [layout, setLayout] = useState<StudioLayout | null>(null);
-  const coverage = useMemo(skillCoverage, []);
   const [view, setView] = useState<"studio" | "all">("studio");
   const [query, setQuery] = useState("");
   const [skillsVisible, setSkillsVisible] = useState(true);
@@ -504,8 +503,7 @@ export function SkillsAtlas() {
             systems that make them reliable.
           </p>
           <p className="studio-coverage">
-            <i />
-            {coverage.assigned} / {coverage.total} skills mapped · 12 specialist rooms
+            <i />A complete toolkit across specialist rooms
           </p>
         </div>
         <div className="studio-view-switch" role="group" aria-label="Skills view">
@@ -520,8 +518,7 @@ export function SkillsAtlas() {
             <Compass size={19} /> Explore rooms
           </button>
           <button aria-pressed={view === "all" || !!normalized} onClick={browseAll}>
-            <Layers3 size={20} /> View all skills{" "}
-            <span className="studio-count">{totalSkills}</span>
+            <Layers3 size={20} /> View all skills
           </button>
         </div>
       </header>
@@ -645,7 +642,7 @@ export function SkillsAtlas() {
                     {roomHeadings[domain]}
                     <em>.</em>
                   </h3>
-                  <span>{allTools.length} tools & techniques</span>
+                  <span>Tools &amp; techniques</span>
                 </div>
                 <div className="studio-room-objects" aria-label="Interactive objects in this room">
                   <span>EXPLORE THE OBJECTS</span>
@@ -685,7 +682,7 @@ export function SkillsAtlas() {
                       aria-controls="studio-room-skills"
                       onClick={() => setSkillsVisible((value) => !value)}
                     >
-                      {skillsVisible ? "Hide skills" : "Show all " + allTools.length + " skills"}
+                      {skillsVisible ? "Hide skills" : "Show all skills"}
                       <ChevronDown
                         size={15}
                         style={{ rotate: skillsVisible ? "180deg" : undefined }}
@@ -726,14 +723,8 @@ export function SkillsAtlas() {
             </div>
             <p>
               {normalized
-                ? matches.reduce((sum, group) => sum + group.items.length, 0) +
-                  " matches for “" +
-                  query.trim() +
-                  "”"
-                : skillGroups.length +
-                  " specialties · " +
-                  totalSkills +
-                  " unique tools & techniques"}
+                ? (matches.length ? "Matches" : "No matches") + " for “" + query.trim() + "”"
+                : "Explore tools & techniques by specialty"}
             </p>
           </div>
           <div className="circuit-search">
@@ -765,9 +756,7 @@ export function SkillsAtlas() {
                   <section key={group.name}>
                     <div>
                       <Icon size={22} aria-hidden="true" />
-                      <span>
-                        {String(index + 1).padStart(2, "0")} / {group.items.length} SKILLS
-                      </span>
+                      <span>{String(index + 1).padStart(2, "0")} / SKILL COLLECTION</span>
                     </div>
                     <h4>
                       <button onClick={() => openGroup(group.name)} aria-haspopup="dialog">

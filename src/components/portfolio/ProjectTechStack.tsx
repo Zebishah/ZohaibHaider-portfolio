@@ -49,7 +49,6 @@ function StackGroups({ groups }: { groups: ProjectStackGroup[] }) {
               {group.reference && (
                 <small className="project-tech-reference">Alternative path</small>
               )}
-              <span>{group.items.length}</span>
             </h4>
             {group.note && <p>{group.note}</p>}
             <ul>
@@ -81,7 +80,6 @@ export function ProjectTechStack({ project, full = false }: { project: Project; 
         .filter((group) => group.items.length),
     [project.stackGroups, normalized],
   );
-  const resultCount = filtered.reduce((sum, group) => sum + group.items.length, 0);
   if (full)
     return (
       <div className="project-tech-complete">
@@ -101,9 +99,7 @@ export function ProjectTechStack({ project, full = false }: { project: Project; 
           <h4 id={`project-stack-${project.slug}`}>
             <Layers3 size={13} /> THE FULL STACK
           </h4>
-          <span>
-            {project.stack.length} tools · {project.stackGroups.length} layers
-          </span>
+          <span>Tools &amp; techniques</span>
         </div>
         <div
           className="project-tech-window"
@@ -144,8 +140,7 @@ export function ProjectTechStack({ project, full = false }: { project: Project; 
                 <span>.</span>
               </Dialog.Title>
               <Dialog.Description>
-                {project.stack.length} tools & techniques across {project.stackGroups.length}{" "}
-                engineering layers.
+                Tools and techniques across the engineering layers.
               </Dialog.Description>
             </div>
             <Dialog.Close className="project-tech-close" aria-label="Close technology stack">
@@ -177,7 +172,7 @@ export function ProjectTechStack({ project, full = false }: { project: Project; 
               </button>
             )}
             <span aria-live="polite">
-              {resultCount} {normalized ? "matches" : "items"}
+              {normalized ? (filtered.length ? "Matches" : "No matches") : "Full stack"}
             </span>
           </div>
           <div className="project-tech-dialog-body">

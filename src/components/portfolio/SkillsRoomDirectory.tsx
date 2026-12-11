@@ -1,7 +1,6 @@
 import { useRef } from "react";
 import { ArrowRight, ArrowUpRight, Compass, Move3D, MousePointer2, ZoomIn } from "lucide-react";
-import { domainTools, skillDomains } from "./skillWorld";
-import { totalSkills } from "@/lib/skills";
+import { skillDomains } from "./skillWorld";
 
 const roomNotes = [
   "Interfaces & design systems",
@@ -46,9 +45,7 @@ export function SkillsRoomDirectory({
           </p>
         </div>
         <button className="studio-directory-index" onClick={onBrowse}>
-          <span>
-            <strong>{totalSkills}</strong> skills in the index
-          </span>
+          <span>Explore the complete skill index</span>
           <ArrowUpRight size={20} aria-hidden="true" />
         </button>
       </header>
@@ -103,7 +100,7 @@ export function SkillsRoomDirectory({
             <strong>{item.name}</strong>
             <span className="studio-room-card-note">{roomNotes[index]}</span>
             <span className="studio-room-card-bottom">
-              <span>{domainTools(index).length} skills</span>
+              <span>Tools &amp; techniques</span>
               <span className="studio-room-card-status">
                 {selected === index ? (
                   <>
