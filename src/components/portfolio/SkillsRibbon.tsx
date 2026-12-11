@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { ArrowUpRight, Pause, Play } from "lucide-react";
-import { skillGroups, totalSkills } from "@/lib/skills";
+import { skillGroups } from "@/lib/skills";
 import { usePortfolioMotion } from "./Motion";
 
 type RibbonSkill = { name: string; domain: string };
@@ -90,7 +90,7 @@ export function SkillsRibbon({ onBrowse }: { onBrowse: () => void }) {
             <i /> THE COMPLETE TOOLKIT
           </p>
           <h3 id="skill-ribbon-title">
-            {totalSkills} skills.<span> Always connected.</span>
+            Engineering skills.<span> Always connected.</span>
           </h3>
           <p>From the first interface to the systems behind it.</p>
         </div>
@@ -107,7 +107,7 @@ export function SkillsRibbon({ onBrowse }: { onBrowse: () => void }) {
       <div
         className="skill-ribbon-lanes"
         role="group"
-        aria-label={`${totalSkills} unique skills in five scrolling rows`}
+        aria-label="Engineering skills in scrolling rows"
       >
         {rows.map((skills, index) => (
           <RibbonRow key={index} skills={skills} index={index} />
