@@ -253,12 +253,13 @@ export function ArchitectureExplorer() {
           </div>
           <div className="architecture-intro">
             <p>
-              Follow the data, decisions, and recovery paths I built across four complete projects.
+              Follow the data, AI decisions, automated workflows, and recovery paths across four
+              complete products.
             </p>
             <div>
               <span>Interface</span>
               <ArrowRight size={12} />
-              <span>API & data</span>
+              <span>API, data &amp; AI</span>
               <ArrowRight size={12} />
               <span>Outcome</span>
             </div>

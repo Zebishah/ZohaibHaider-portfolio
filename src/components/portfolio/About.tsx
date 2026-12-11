@@ -54,11 +54,11 @@ const stats = [
     href: "#experience",
   },
   {
-    value: 5,
-    suffix: "+",
-    label: "Payment-integrated applications",
-    detail: "Payments, accounting & financial flows",
-    icon: CreditCard,
+    value: projects.length,
+    suffix: "",
+    label: "Featured engineering projects",
+    detail: "Full-stack products, AI agents & automation",
+    icon: BrainCircuit,
     href: "#work",
   },
 ];
@@ -97,17 +97,17 @@ const focusAreas = [
   {
     id: "ai",
     icon: BrainCircuit,
-    tab: "Applied AI",
+    tab: "AI products & agents",
     number: "02",
-    title: "Intelligence that can do something useful.",
+    title: "Build AI that works with the real world.",
     description:
-      "I build AI into a defined workflow: retrieve the right context, reason with tools, ask for approval when it matters, and verify what happened. My wider AI work includes voice interfaces and LoRA/QLoRA fine-tuning pipelines.",
+      "I build full-stack AI products, from LLM integration and tenant-scoped RAG to stateful agents, MCP tools, and human-in-the-loop approvals. I also work with voice interfaces, LLM evaluation, and LoRA/QLoRA fine-tuning.",
     points: [
       "Grounded answers with retrieval and source evidence",
       "Stateful agents with scoped operational tools",
       "Human approval before sensitive actions",
     ],
-    tools: ["LangGraph", "RAG / Qdrant", "FastAPI", "MCP", "LoRA / QLoRA"],
+    tools: ["AI agents", "LangGraph", "RAG / Qdrant", "MCP", "LLM evaluation", "LoRA / QLoRA"],
     flow: [
       {
         icon: Database,
@@ -161,28 +161,32 @@ const focusAreas = [
   {
     id: "delivery",
     icon: Rocket,
-    tab: "End-to-end delivery",
+    tab: "Business automation",
     number: "04",
-    title: "Stay with the work. All the way to delivery.",
+    title: "Turn repetitive work into reliable automation.",
     description:
-      "I like understanding the whole product. I work across requirements, system design, implementation, testing, and deployment, with production behavior in mind.",
+      "I connect AI, business APIs, webhooks, and durable background work to automate operational processes. I build the complete workflow, from integration and validation through testing, deployment, and recovery.",
     points: [
-      "Translate product requirements into a technical plan",
-      "Build and test the complete feature flow",
-      "Connect development with deployment and debugging",
+      "Workflow automation with n8n, Inngest, and business APIs",
+      "AI-assisted classification, routing, and human review",
+      "Durable processing with retries, audit history, and recovery",
     ],
-    tools: ["Docker / AWS", "CI/CD", "Integration testing", "Playwright / Jest"],
+    tools: ["n8n", "Inngest", "Apify", "Webhooks", "Intercom", "CI/CD"],
     flow: [
       {
         icon: Blocks,
-        title: "Understand & design",
-        detail: "Requirements, contracts, and data models.",
+        title: "Connect the inputs",
+        detail: "Webhooks, APIs, and business records.",
       },
-      { icon: Code2, title: "Build & test", detail: "The interface, the API, and the edge cases." },
-      { icon: Rocket, title: "Ship & improve", detail: "Deployment, debugging, and iteration." },
+      { icon: Code2, title: "Process reliably", detail: "AI-assisted analysis and durable jobs." },
+      {
+        icon: Rocket,
+        title: "Deliver & verify",
+        detail: "Human review, write-back, and audit history.",
+      },
     ],
     project: "case-lens",
-    proof: "Intelligence inside the HR support workflow",
+    proof: "AI-powered HR workflow automation",
   },
 ];
 
@@ -414,7 +418,7 @@ export function About() {
                 </a>
               </div>
               <div className="about-person-status">
-                <span aria-hidden="true" /> Open to full-time roles &amp; freelance work
+                <span aria-hidden="true" /> Open to full-stack, backend &amp; AI roles
               </div>
             </div>
             <div className="about-education">
@@ -432,7 +436,7 @@ export function About() {
           </aside>
           <div className="about-intro-copy">
             <p className="about-kicker">
-              <span /> FULL-STACK ENGINEERING × APPLIED AI
+              <span /> FULL-STACK ENGINEERING × AI AUTOMATION
             </p>
             <h2 id="about-title">
               I make the whole
@@ -444,20 +448,20 @@ export function About() {
               <br />I connect the pieces to build software people can actually use.
             </p>
             <p className="about-story">
-              I’m Zohaib, a full-stack and AI software engineer who turns complex problems into{" "}
-              <strong>polished products and dependable systems</strong>. I bring the interface,
-              backend, data, and AI together, taking an idea from architecture and implementation
-              through testing and deployment.
+              I’m Zohaib, a Full-Stack &amp; AI Software Engineer with 2+ years of professional
+              experience delivering 12+ production applications across SaaS, fintech, healthcare,
+              marketplaces, and CRM. I build{" "}
+              <strong>secure, scalable software and AI-powered products</strong>, from the interface
+              and data model to the API, testing, and deployment.
             </p>
             <p className="about-story">
-              From{" "}
+              My engineering experience spans React, Next.js, Node.js, NestJS, Python and FastAPI,
+              secure multi-tenant systems, payments, and event-driven reliability. In AI, I build{" "}
               <strong>
-                SaaS platforms and payment integrations to RAG pipelines and LangGraph agents
-              </strong>
-              , I build the workflows that make a product useful. My work combines React, Next.js,
-              Node.js, and Python with secure APIs, reliable background processing, and AI tools
-              with human oversight. I focus on the details that matter: a clear experience, sound
-              technical decisions, and software that holds up beyond the demo.
+                agentic workflows, RAG systems, LLM integrations, and intelligent automation
+              </strong>{" "}
+              with LangGraph, MCP, n8n, structured outputs, evaluation, and human oversight. I focus
+              on products that solve real business problems, not AI for its own sake.
             </p>
             <div className="about-belief">
               <span className="about-belief-icon">

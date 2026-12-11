@@ -79,11 +79,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Zohaib Haider — Full-stack AI & Software Engineer" },
+      { title: "Zohaib Haider | Full-Stack & AI Software Engineer" },
       {
         name: "description",
         content:
-          "Zohaib Haider — full-stack software and AI engineer. Agentic AI, RAG, production platforms, payments, and reliable automation.",
+          "Zohaib Haider, Full-Stack & AI Software Engineer. Scalable products, AI agents, RAG, LLM integrations, secure services, and intelligent automation.",
       },
       { name: "author", content: "Zohaib Haider" },
       { property: "og:site_name", content: "Zohaib Haider" },

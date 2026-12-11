@@ -42,7 +42,7 @@ export function PortraitCard({
       </figcaption>
       {availability && (
         <p className="portrait-card-availability">
-          <i aria-hidden="true" /> Open to full-time roles and freelance projects
+          <i aria-hidden="true" /> Open to software &amp; AI engineering roles
         </p>
       )}
     </figure>

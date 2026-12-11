@@ -12,20 +12,20 @@ import { Footer } from "@/components/portfolio/Footer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Zohaib Haider — Full-stack Software Engineer | AI Systems" },
+      { title: "Zohaib Haider | Full-Stack & AI Software Engineer" },
       {
         name: "description",
         content:
-          "Zohaib Haider builds websites, web applications, business dashboards, AI integrations, and workflow automation that connect operations, reporting, and business data.",
+          "Zohaib Haider is a Full-Stack & AI Software Engineer building scalable software, AI products, agentic workflows, RAG, and intelligent business automation.",
       },
       {
         property: "og:title",
-        content: "Zohaib Haider — Full-stack Software Engineer | AI Systems",
+        content: "Zohaib Haider | Full-Stack & AI Software Engineer",
       },
       {
         property: "og:description",
         content:
-          "Custom websites, business dashboards, AI integrations, and workflow automation. Full-stack engineering with React, Node.js, Python, and FastAPI.",
+          "Full-stack engineering and AI automation: React, Next.js, Node.js, NestJS, Python, FastAPI, AI agents, RAG, LangGraph, MCP, and n8n.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

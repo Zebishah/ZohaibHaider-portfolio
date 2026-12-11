@@ -1,4 +1,14 @@
-import { Braces, Layers3, Network, Pause, Play } from "lucide-react";
+import {
+  BrainCircuit,
+  Braces,
+  Database,
+  Layers3,
+  Network,
+  Pause,
+  Play,
+  Sparkles,
+  Workflow,
+} from "lucide-react";
 import { FaAws } from "react-icons/fa6";
 import {
   SiDocker,
@@ -28,13 +38,19 @@ import "./HeroStack.css";
 
 const technologies = [
   { label: "React", icon: SiReact, color: "#00a6d5" },
+  { label: "AI Agents", icon: BrainCircuit, color: "#547927" },
   { label: "Next.js", icon: SiNextdotjs, color: "#20382d" },
+  { label: "RAG", icon: Database, color: "#547927" },
   { label: "JavaScript", icon: SiJavascript, color: "#c99808" },
   { label: "TypeScript", icon: SiTypescript, color: "#087fc8" },
+  { label: "LangGraph", icon: Network, color: "#547927" },
   { label: "Python", icon: SiPython, color: "#2586b9" },
   { label: "Node.js", icon: SiNodedotjs, color: "#68a82e" },
   { label: "NestJS", icon: SiNestjs, color: "#d82b53" },
   { label: "FastAPI", icon: SiFastapi, color: "#009688" },
+  { label: "LLM Integration", icon: Sparkles, color: "#547927" },
+  { label: "MCP", icon: Braces, color: "#364d40" },
+  { label: "n8n Automation", icon: Workflow, color: "#c55452" },
   { label: "Tailwind CSS", icon: SiTailwindcss, color: "#09a6bc" },
   { label: "PostgreSQL", icon: SiPostgresql, color: "#36678f" },
   { label: "MongoDB", icon: SiMongodb, color: "#429944" },
@@ -44,8 +60,7 @@ const technologies = [
   { label: "Docker", icon: SiDocker, color: "#168bd1" },
   { label: "GraphQL", icon: SiGraphql, color: "#d6379b" },
   { label: "LangChain", icon: SiLangchain, color: "#225a44" },
-  { label: "RAG / LangGraph", icon: Network, color: "#547927" },
-  { label: "MCP", icon: Braces, color: "#364d40" },
+  { label: "LoRA / QLoRA", icon: BrainCircuit, color: "#547927" },
   { label: "PyTorch", icon: SiPytorch, color: "#dc5837" },
   { label: "Supabase", icon: SiSupabase, color: "#2b9d72" },
   { label: "Git", icon: SiGit, color: "#e05a3f" },

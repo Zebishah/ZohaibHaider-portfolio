@@ -500,7 +500,8 @@ export function SkillsAtlas() {
             Step inside my toolkit<span>.</span>
           </h2>
           <p className="studio-intro">
-            Twelve rooms. Every layer of my work. Explore the objects inside.
+            Explore full-stack engineering, AI agents, RAG, model adaptation, automation, and the
+            systems that make them reliable.
           </p>
           <p className="studio-coverage">
             <i />

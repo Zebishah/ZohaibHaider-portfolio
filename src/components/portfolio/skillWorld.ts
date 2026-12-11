@@ -20,6 +20,9 @@ const group = (name: SkillName): string[] => [
 ];
 const retrieval = [
   "RAG",
+  "Document Ingestion",
+  "Vector Search",
+  "Source Citations",
   "Semantic Search",
   "Hybrid Retrieval",
   "Embeddings",
@@ -28,7 +31,7 @@ const retrieval = [
   "LangChain Text Splitters",
 ];
 const searchData = ["Qdrant", "Elasticsearch", "pgvector"];
-const searchModels = ["Mistral Embed", "Voyage AI"];
+const searchModels = ["Gemini Embeddings", "Mistral Embed", "Voyage AI"];
 const voiceModels = ["Whisper", "Orpheus"];
 function domain(
   name: string,
@@ -104,14 +107,15 @@ export const skillDomains = [
       ),
     ],
     [
+      "AI Agents",
+      "LLM Integration",
       "LangGraph",
       "LangChain",
       "Tool Calling",
       "Human-in-the-Loop",
       "AI Memory",
-      "Groq",
+      "LLM Evaluation",
       "Gemini API",
-      "Qwen",
     ],
   ),
   domain(
@@ -121,13 +125,13 @@ export const skillDomains = [
     [...retrieval, ...searchData, ...searchModels],
     [
       "RAG",
-      "Semantic Search",
+      "Vector Search",
+      "Document Ingestion",
       "Embeddings",
       "Reranking",
       "Qdrant",
-      "Elasticsearch",
-      "pgvector",
-      "Voyage AI",
+      "Gemini Embeddings",
+      "Source Citations",
     ],
   ),
   domain(
@@ -190,7 +194,16 @@ export const skillDomains = [
     Workflow,
     "Event-driven jobs, AI tool connections, application integrations, webhooks, and automated business workflows.",
     group("Automation & integrations"),
-    ["n8n", "Inngest", "MCP", "Webhooks", "Gmail API", "Intercom Canvas Kit", "Apify", "Cron Jobs"],
+    [
+      "AI Automation",
+      "n8n",
+      "Inngest",
+      "MCP",
+      "Webhooks",
+      "Intercom Canvas Kit",
+      "Apify",
+      "Workflow Automation",
+    ],
   ),
   domain(
     "Testing & Quality",
@@ -261,6 +274,31 @@ export const skillCoverage = () => {
   };
 };
 export const toolNotes: Record<string, { label: string; description: string }> = {
+  "AI Agents": {
+    label: "Agentic application workflows",
+    description:
+      "Coordinates models, bounded tools, state, evidence, and review stages to investigate incidents and propose appropriate next steps.",
+  },
+  "LLM Integration": {
+    label: "AI-powered product services",
+    description:
+      "Connects Gemini, Groq, and other model APIs to typed backend services, structured responses, authorization, and fallback paths.",
+  },
+  "AI Automation": {
+    label: "Intelligent business workflows",
+    description:
+      "Combines AI-assisted decisions with durable jobs, n8n workflows, business APIs, and explicit human review where required.",
+  },
+  "Document Ingestion": {
+    label: "Knowledge preparation",
+    description:
+      "Extracts document text, creates page-aware chunks, and prepares tenant-scoped records for retrieval and citations.",
+  },
+  "Source Citations": {
+    label: "Grounded AI responses",
+    description:
+      "Links retrieved evidence to the findings so reviewers can inspect the source rather than relying on an unsupported model answer.",
+  },
   LangGraph: {
     label: "Stateful agent orchestration",
     description:

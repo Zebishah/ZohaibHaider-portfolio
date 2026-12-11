@@ -43,3 +43,9 @@ GitHub repository identities and access were checked using the connected GitHub 
 ## Motion references
 
 The visual composition follows the user's reference. Implementation research included the [Codrops 3D carousel study](https://tympanus.net/Development/3DCarousel/), [Motion scroll-linked animation documentation](https://motion.dev/docs/react-use-scroll), and the [React Three Fiber Canvas documentation](https://r3f.docs.pmnd.rs/api/canvas). The page uses its own composition and code, not a copied template.
+
+## AI and full-stack positioning refresh
+
+The homepage hero, navigation, portrait, About, skills explorer, project cards, case-study scope labels, experience, contact, footer and SEO copy were aligned with the owner's updated professional positioning: Full-Stack & AI Software Engineer. The four current default-branch project READMEs were checked again; the existing case-study evidence distinguishes deployed paths, configured integrations, and retained reference implementations. AI capability claims are grounded in the projects, including Drive Pilot's authorized read-only assistant, not a claim that every commercial application used AI. Independent project work is explicitly separated from employment.
+
+The existing supplied resume PDF was retained as an exact asset; updated website copy is not a replacement for the owner's separately maintained résumé.

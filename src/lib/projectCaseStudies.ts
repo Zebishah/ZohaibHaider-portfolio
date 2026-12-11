@@ -26,9 +26,9 @@ export const projectCaseStudies: Record<string, ProjectCaseStudyData> = {
   "trace-ops": {
     card: {
       overview:
-        "An AI operations workspace that investigates incidents using company knowledge, live business records, and past resolutions. Findings, proposed actions, human approvals, and execution history stay connected to the same incident.",
+        "An agentic AI incident investigation and automation platform that connects company knowledge, live business records, and past resolutions. Stateful agents, findings, human approvals, and execution history stay connected to the same incident.",
       build:
-        "Full-stack engineering across the React workspace, FastAPI services, LangGraph tool workflows, tenant-scoped RAG, approval and recovery paths, MCP integrations, voice input, and an isolated classifier training and evaluation workspace.",
+        "Built the React workspace and FastAPI services, stateful LangGraph agents, tenant-scoped RAG, MCP tools, human approval and recovery, n8n automation, voice input, and isolated LoRA/QLoRA fine-tuning and evaluation tooling.",
       impact:
         "Brings evidence and decision-making into one inspectable workflow. Sensitive proposals require explicit approval, results are verified, and incident memory helps future investigations. The public refund demonstration uses a simulated internal ledger.",
     },
@@ -204,7 +204,7 @@ export const projectCaseStudies: Record<string, ProjectCaseStudyData> = {
   "case-lens": {
     card: {
       overview:
-        "An HR case intelligence platform that brings employee identity, conversation classification, related history, and stakeholder context into Intercom, with a separate dashboard for review and operations.",
+        "An AI-powered HR case intelligence and automation platform that brings employee identity, conversation classification, related history, and stakeholder context into Intercom, with a separate dashboard for review and operations.",
       build:
         "Built the Next.js dashboard, TypeScript/Express services, signed Intercom and email ingestion, Gemini intelligence, deterministic employee matching, Box directory sync, durable processing, review workflows, and a scoped read-only assistant.",
       impact:
@@ -382,7 +382,7 @@ export const projectCaseStudies: Record<string, ProjectCaseStudyData> = {
   "drive-pilot": {
     card: {
       overview:
-        "A driving-lesson marketplace connecting student discovery and booking with instructor teaching, earnings, and administrator oversight. Scheduling, messaging, learning progress, and a complete Stripe payment lifecycle share the same product.",
+        "An AI-enabled driving lesson marketplace connecting instructor discovery, scheduling, bookings, real-time messaging, learning progress, and financial automation. A read-only AI assistant supports product guidance without bypassing payment or booking authorization.",
       build:
         "Built role-based React dashboards, GraphQL and REST services, timezone-aware scheduling, real-time messaging, document workflows, Stripe checkout and Connect payouts, scheduled charges, refunds, financial reconciliation, and a read-only assistant.",
       impact:
@@ -563,7 +563,7 @@ export const projectCaseStudies: Record<string, ProjectCaseStudyData> = {
   "dealer-flow": {
     card: {
       overview:
-        "A dealership operations and vehicle-intelligence platform connecting leads, follow-ups, appointments, sales, commissions, inventory, and analytics. Role-aware AI explains authorized records, while on-demand acquisition keeps external vehicle data inspectable.",
+        "An AI-powered dealership CRM and vehicle intelligence platform connecting leads, appointments, sales, commissions, inventory, and analytics. Role-aware AI tools explain authorized records, while on-demand vehicle data acquisition keeps external inventory inspectable.",
       build:
         "Built the React workspace, typed Express APIs, PostgreSQL models, customer handoff workflows, Apify acquisition and reconciliation, source-health diagnostics, scoped AI tools, session security, caching, tests, and deployment configuration.",
       impact:

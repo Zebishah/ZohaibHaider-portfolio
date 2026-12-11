@@ -7,7 +7,7 @@ export function Footer() {
       <a href="/" className="footer-name">
         Zohaib Haider<span>© {new Date().getFullYear()}</span>
       </a>
-      <span>FULL-STACK SOFTWARE / APPLIED AI / REAL SYSTEMS</span>
+      <span>FULL-STACK SOFTWARE / AI ENGINEERING / AUTOMATION</span>
       <div>
         <button className="footer-motion" onClick={toggle} aria-pressed={!enabled}>
           {enabled ? <Pause size={13} /> : <Play size={13} />}
