@@ -1,4 +1,4 @@
-import { ArrowUpRight, BriefcaseBusiness, GraduationCap } from "lucide-react";
+import { ArrowUpRight, BrainCircuit, BriefcaseBusiness, GraduationCap } from "lucide-react";
 import { Reveal } from "./Reveal";
 import { socials } from "@/lib/socials";
 export function Experience() {
@@ -24,7 +24,7 @@ export function Experience() {
             Commercial software experience.
             <br />A software engineering degree.
             <br />
-            An expanding practice in applied AI.
+            Hands-on AI engineering and automation.
           </p>
           <a className="text-link" href={socials.resume} target="_blank" rel="noreferrer">
             Read the full résumé <ArrowUpRight size={18} />
@@ -41,12 +41,32 @@ export function Experience() {
             <p>
               Contributed to 12+ commercial web applications across SaaS, fintech, healthcare,
               marketplaces, and CRM. Built React and Next.js interfaces, Node.js and NestJS
-              backends, role-based systems, and third-party integrations.
+              backends, role-based systems, and third-party integrations. Integrated LLM-powered
+              assistants with role-authorized tool calling into client applications.
             </p>
             <div className="experience-tags">
               <span>Payments & accounting</span>
               <span>Multi-tenant SaaS</span>
               <span>End-to-end delivery</span>
+              <span>LLM integrations</span>
+            </div>
+          </Reveal>
+          <Reveal className="experience-entry">
+            <span className="timeline-icon">
+              <BrainCircuit size={20} />
+            </span>
+            <span className="eyebrow">INDEPENDENT ENGINEERING / SELECTED PORTFOLIO</span>
+            <h3>AI Products &amp; Automation</h3>
+            <p className="experience-company">Trace Ops, Case Lens, Drive Pilot, Dealer Flow</p>
+            <p>
+              Built end-to-end AI-enabled products with LangGraph agents, RAG, MCP, LLM tools, data
+              integration, business automation, and human-reviewed workflows. Developed Qwen
+              LoRA/QLoRA fine-tuning and evaluation tooling alongside secure application services.
+            </p>
+            <div className="experience-tags">
+              <span>Agentic AI &amp; RAG</span>
+              <span>n8n &amp; workflow automation</span>
+              <span>AI-powered products</span>
             </div>
           </Reveal>
           <Reveal className="experience-entry">

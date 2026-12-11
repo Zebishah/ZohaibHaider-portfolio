@@ -137,24 +137,22 @@ export function Hero() {
           <div className="hero-copy">
             <div className="hero-specialty">
               <Layers3 size={21} aria-hidden="true" />
-              <span>FULL-STACK &amp; AI ENGINEER</span>
+              <span>SOFTWARE PRODUCTS &amp; AI AUTOMATION</span>
             </div>
             <h1 className="hero-intro-title" id="hero-title">
-              <span>FULL-STACK</span>
+              <span>FULL-STACK &amp; AI</span>
               <span>SOFTWARE ENGINEER</span>
             </h1>
             <div className="hero-title-stroke" aria-hidden="true" />
             <div className="hero-intro-story">
-              <p className="hero-focus">
-                Production Platforms. Payment Integrations. Intelligent AI Systems.
-              </p>
+              <p className="hero-focus">Scalable Software. AI Products. Intelligent Automation.</p>
               <p className="hero-intro-description">
-                Full-Stack &amp; AI Software Engineer with 2+ years of experience delivering 12+
-                production-grade applications. I build modern frontends, scalable backends, secure
-                APIs, payment systems, and third-party integrations. My expertise includes AI/LLM
-                integrations, RAG, LangChain, LangGraph, MCP, human-in-the-loop workflows, and
-                fine-tuning. From architecture and testing to cloud deployment, I deliver reliable,
-                scalable, end-to-end software solutions.
+                I’m a Full-Stack &amp; AI Software Engineer with 2+ years of professional experience
+                delivering 12+ production applications. I build secure web platforms, AI-powered
+                products, agentic workflows, and business automation. My work connects React and
+                Next.js, Node.js and Python services, LLM integrations, RAG, LangGraph, MCP, n8n,
+                and reliable data systems. From architecture and testing to cloud deployment, I
+                build software that is useful, maintainable, and dependable.
               </p>
               <div className="hero-intro-actions">
                 <a className="hero-work-button" href="#work">

@@ -59,7 +59,7 @@ export function HeroPortrait() {
           <Code2 size={17} /> Full-stack <i />
         </span>
         <span className="hero-portrait-tag hero-portrait-tag-ai">
-          <Cpu size={17} /> AI systems <i />
+          <Cpu size={17} /> AI engineering <i />
         </span>
       </motion.div>
     </div>

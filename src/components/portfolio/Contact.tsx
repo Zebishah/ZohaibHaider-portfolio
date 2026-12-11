@@ -46,11 +46,13 @@ export function Contact() {
         <div className="contact-bottom">
           <div className="contact-invitation">
             <p>
-              Looking for someone who can connect
-              <br />
-              the interface, the intelligence, and the system?
+              Looking for a Full-Stack, Backend, or AI Software Engineer who can build complete
+              products and reliable AI automation?
             </p>
-            <p>Let's talk about the work.</p>
+            <p>
+              Open to full-time and remote roles in full-stack engineering, backend development,
+              agentic AI, and AI automation. Let’s talk.
+            </p>
             <a
               className="button button-lime"
               href={socials.resume}

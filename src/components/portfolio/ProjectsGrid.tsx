@@ -125,7 +125,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         <ProjectStory project={project} />
         <div className="project-build-meta">
           <span>
-            <Code2 size={13} aria-hidden="true" /> Full-stack engineering
+            <Code2 size={13} aria-hidden="true" /> {project.scope}
           </span>
           <span>
             <Layers3 size={13} aria-hidden="true" /> {study.capabilities.length} product areas
@@ -164,7 +164,7 @@ export function ProjectsGrid() {
     <section className="work-section section-wrap" id="work" aria-labelledby="work-title">
       <div className="section-label">
         <span>03 / SELECTED WORK</span>
-        <span>FOUR SYSTEMS. DIFFERENT CHALLENGES.</span>
+        <span>FOUR PRODUCTS. FULL-STACK &amp; AI ENGINEERING.</span>
       </div>
       <Reveal className="work-heading">
         <div>
@@ -178,9 +178,9 @@ export function ProjectsGrid() {
         <div>
           <ArrowDownRight size={58} strokeWidth={1} />
           <p>
-            AI investigations. HR case intelligence.
+            Agentic AI. HR workflow automation.
             <br />
-            Payments. Vehicle data.
+            Marketplaces. AI-powered CRM.
             <br />
             Explore the engineering behind each one.
           </p>

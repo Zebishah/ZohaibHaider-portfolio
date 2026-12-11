@@ -40,7 +40,10 @@ export function SkillsRoomDirectory({
           <h3 id="studio-directory-title">
             Find the expertise you need<span>.</span>
           </h3>
-          <p>Twelve specialties. One connected toolkit. Pick a room to explore.</p>
+          <p>
+            Twelve specialties across full-stack software, AI engineering, and automation. Pick a
+            room to explore.
+          </p>
         </div>
         <button className="studio-directory-index" onClick={onBrowse}>
           <span>

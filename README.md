@@ -1,6 +1,6 @@
-# Zohaib Haider — Full-stack AI & Software Engineer
+# Zohaib Haider | Full-Stack & AI Software Engineer
 
-A portfolio built around cream, forest green, oversized editorial typography, the owner's supplied portrait, and four detailed engineering case studies.
+A portfolio showcasing scalable full-stack software, AI-powered products, agentic systems, and intelligent business automation through four detailed engineering case studies.
 
 The homepage includes an animated layered portrait hero, an about section with four sourced statistics, a searchable skills explorer, an on-demand React Three Fiber sculpture, 3D project previews and scroll-linked cards, an interactive architecture explorer, professional experience, education, résumé access, and direct contact links.
 

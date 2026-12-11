@@ -10,6 +10,7 @@ export type Project = {
   tagline: string;
   overview: string;
   role: string;
+  scope: string;
   tags: string[];
   stack: string[];
   stackGroups: ProjectStackGroup[];
@@ -31,11 +32,12 @@ export const projects: Project[] = [
     slug: "trace-ops",
     title: "Trace Ops",
     shortTitle: "Trace Ops",
-    category: "Agentic AI · Operations",
+    category: "Agentic AI · Incident Automation",
+    scope: "Full-stack & agentic AI",
     tagline: "From operational incident to evidence-backed action.",
     overview: projectCaseStudies["trace-ops"].card.overview,
     role: "Full-stack AI engineering across FastAPI services, LangGraph orchestration, retrieval, operational tools, approvals, voice interfaces, the frontend, and an isolated classifier fine-tuning pipeline.",
-    tags: ["LangGraph", "FastAPI", "RAG", "Qdrant", "Human-in-the-loop"],
+    tags: ["LangGraph", "FastAPI", "RAG", "MCP", "n8n"],
     stack: getProjectStack("trace-ops"),
     stackGroups: projectStacks["trace-ops"],
     features: [
@@ -63,8 +65,9 @@ export const projects: Project[] = [
     slug: "case-lens",
     title: "Case Lens",
     shortTitle: "Case Lens",
-    category: "Applied AI · HR Operations",
-    tagline: "The right employee context. Inside the conversation.",
+    category: "AI · HR Workflow Automation",
+    scope: "Full-stack & AI automation",
+    tagline: "AI-powered case intelligence, inside the HR workflow.",
     overview: projectCaseStudies["case-lens"].card.overview,
     role: "Full-stack development across the Next.js dashboard, TypeScript API, Intercom Canvas and webhooks, Gemini intelligence, Box directory sync, durable ingestion, and background processing.",
     tags: ["Next.js", "Gemini", "Intercom", "PostgreSQL", "Apify"],
@@ -95,10 +98,11 @@ export const projects: Project[] = [
     slug: "drive-pilot",
     title: "Drive Pilot",
     shortTitle: "Drive Pilot",
-    category: "Full-stack · Marketplace & Payments",
-    tagline: "A lesson marketplace with a serious payment engine.",
+    category: "Marketplace · Payments · AI",
+    scope: "Full-stack, payments & AI",
+    tagline: "Lessons, payments, and intelligent guidance in one marketplace.",
     overview: projectCaseStudies["drive-pilot"].card.overview,
-    role: "Full-stack engineering across role-based dashboards, GraphQL APIs, scheduling, messaging, Stripe checkout and Connect payouts, refund consistency, and background processing.",
+    role: "Full-stack engineering across role-based dashboards, GraphQL APIs, scheduling, messaging, Stripe Connect payouts, refund consistency, background processing, and authorized read-only AI assistance.",
     tags: ["React", "GraphQL", "Stripe Connect", "MongoDB", "Redis"],
     stack: getProjectStack("drive-pilot"),
     stackGroups: projectStacks["drive-pilot"],
@@ -108,6 +112,7 @@ export const projects: Project[] = [
       "Stripe checkout, scheduled off-session charges, refunds, and instructor payouts.",
       "Guarded booking transitions, idempotent financial operations, durable webhooks, and reconciliation.",
       "Real-time chat, reviews, document verification, and Redis caches with explicit invalidation.",
+      "Read-only AI product guidance and authorized workspace assistance.",
     ],
     problem:
       "A booking is also a financial workflow. Reschedules, cancellations, scheduled charges, and payouts must stay consistent across three user roles.",
@@ -127,8 +132,9 @@ export const projects: Project[] = [
     slug: "dealer-flow",
     title: "Dealer Flow",
     shortTitle: "Dealer Flow",
-    category: "Full-stack · Automotive Intelligence",
-    tagline: "Dealership operations, connected to vehicle intelligence.",
+    category: "AI-powered CRM · Vehicle Intelligence",
+    scope: "Full-stack & AI engineering",
+    tagline: "AI-powered dealership operations and vehicle intelligence.",
     overview: projectCaseStudies["dealer-flow"].card.overview,
     role: "Full-stack engineering across dealership workflows, React interfaces, typed APIs, PostgreSQL data models, vehicle acquisition, AI tools, and asynchronous ingestion architectures.",
     tags: ["React", "PostgreSQL", "Apify", "Puppeteer", "AI Tools"],

@@ -109,7 +109,7 @@ export function ProjectCaseStudy({ project }: { project: Project }) {
               <dl>
                 <div>
                   <dt>My scope</dt>
-                  <dd>Full-stack engineering</dd>
+                  <dd>{project.scope}</dd>
                 </div>
                 <div>
                   <dt>Product coverage</dt>
